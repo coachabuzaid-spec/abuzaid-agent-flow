@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-agent-flow",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": true,
   "type": "module",
   "description": "Deterministic task dependency and capability-policy validator",
@@ -10,5 +10,14 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coachabuzaid-spec/abuzaid-agent-flow.git"
+  },
+  "homepage": "https://github.com/coachabuzaid-spec/abuzaid-agent-flow#readme",
+  "bugs": {
+    "url": "https://github.com/coachabuzaid-spec/abuzaid-agent-flow/issues"
   }
 }
