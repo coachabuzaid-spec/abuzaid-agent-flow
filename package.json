@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-agent-flow",
-  "version": "0.1.0-alpha.3",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Deterministic task dependency and capability-policy validator",
