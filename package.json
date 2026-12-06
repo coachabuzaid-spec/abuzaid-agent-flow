@@ -1,0 +1,14 @@
+{
+  "name": "abuzaid-agent-flow",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic task dependency and capability-policy validator",
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
