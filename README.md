@@ -26,3 +26,5 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 
 ## Alpha.3 changes
 Rejects sparse dependency/capability arrays and replaces recursive graph traversal with an iterative stack. This is planning validation, not execution authorization.
+
+## 1.1.0-beta.1: executionState. Derive ready, waiting, blocked, running, done and failed tasks from a validated dependency graph and explicit execution records. Failed ancestors block descendants. Reject inconsistent records and unauthorized capabilities. Does not execute tasks or provide durable scheduling.
